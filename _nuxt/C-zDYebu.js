@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./BhYjqq4o.js";import{C as t,M as n,S as r,b as i,v as a,x as o}from"#entry";import{t as s}from"./BwjtSyck.js";var c={class:`home`},l={class:`home-content`},u=t({__name:`index`,setup(t){return e({title:`中文心理自评`,titleTemplate:`PsychoScale · %s`}),(e,t)=>(n(),i(`main`,c,[a(`div`,l,[t[0]||=a(`h1`,{class:`home-title`},[o(`Psycho`),a(`span`,null,`Scale`)],-1),r(s)])]))}});export{u as default};
