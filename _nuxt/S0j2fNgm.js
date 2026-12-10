@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{C as e,P as t,S as n,b as r,i,n as a,t as o,z as s}from"#entry";var c={},l={class:`site-header`},u={class:`container header-inner`};function d(o,c){return t(),n(`header`,l,[r(`div`,u,[i(a,{class:`brand`,to:`/`},{default:s(()=>[...c[0]||=[e(`PsychoScale`,-1)]]),_:1}),i(a,{class:`quiet-link`,to:`/search/`},{default:s(()=>[...c[1]||=[e(`量表检索`,-1)]]),_:1})])])}var f=Object.assign(o(c,[[`render`,d]]),{__name:`InnerHeader`});export{f as t};
